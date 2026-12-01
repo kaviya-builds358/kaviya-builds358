@@ -33,4 +33,16 @@ To become a skilled technology professional by continuously learning, building p
 
 - LinkedIn: Add your LinkedIn profile link here.
 
+🛠️ Technical Skills
+
+Programming: Python (Learning)
+
+Database: SQL (Learning)
+
+Web Technologies: HTML, CSS (Learning)
+
+Tools: Git, GitHub
+
+Interests: Artificial Intelligence, Data Analytics
+
 Thanks for visiting my profile! 😊
