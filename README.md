@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi there 👋, I'm Kaviya!
 
-<!--
-**kaviya-builds358/kaviya-builds358** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 II B.Sc. Computer Science Student
 
-Here are some ideas to get you started:
+💡 Interested in Artificial Intelligence and Data Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning new technologies and building beginner-friendly projects.
+
+👩‍💻 About Me
+
+- 🎓 Computer Science student
+- 🤖 Exploring AI and Data Analytics
+- 🚀 Building my first AI project – JobMatch AI
+- 📚 Always curious to learn and improve my skills
+
+🛠️ Areas I'm Exploring
+
+- Python
+- SQL
+- Artificial Intelligence
+- Data Analytics
+- Git & GitHub
+
+🚀 My Projects
+
+- JobMatch AI – An AI-powered job description and resume matching project (In Progress).
+
+🎯 My Goal
+
+To become a skilled technology professional by continuously learning, building projects, and gaining practical experience.
+
+🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile link here.
+
+Thanks for visiting my profile! 😊
